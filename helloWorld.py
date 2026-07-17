@@ -1,2 +1,3 @@
 print("Hello World")
-print("Hi")
+print("Weh")
+a=1+1
